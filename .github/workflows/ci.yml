@@ -1,0 +1,59 @@
+name: Build EF Homework
+
+on:
+  push:
+    branches:
+      - master
+      - main
+      - homework-docker-compose-ci
+
+  pull_request:
+    branches:
+      - master
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: promocode_factory
+          POSTGRES_USER: promocode_user
+          POSTGRES_PASSWORD: promocode_password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U promocode_user -d promocode_factory"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 5
+
+    env:
+      ConnectionStrings__DefaultConnection: Host=localhost;Port=5432;Database=promocode_factory;Username=promocode_user;Password=promocode_password
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 8
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+
+      - name: Restore dependencies
+        run: dotnet restore Homeworks/EF/src/PromoCodeFactory.sln
+
+      - name: Build
+        run: dotnet build Homeworks/EF/src/PromoCodeFactory.sln --configuration Release --no-restore
+
+      - name: Install EF Core CLI
+        run: dotnet tool install --global dotnet-ef --version 8.0.11
+
+      - name: Apply EF Core migrations
+        run: dotnet ef database update --project Homeworks/EF/src/PromoCodeFactory.DataAccess/PromoCodeFactory.DataAccess.csproj --startup-project Homeworks/EF/src/PromoCodeFactory.WebHost/PromoCodeFactory.WebHost.csproj
+
+      - name: Test
+        run: dotnet test Homeworks/EF/src/PromoCodeFactory.sln --configuration Release --no-build
