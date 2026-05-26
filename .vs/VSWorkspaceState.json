@@ -2,12 +2,15 @@
   "ExpandedNodes": [
     "",
     "\\Homeworks",
-    "\\Homeworks\\Base",
-    "\\Homeworks\\Base\\src",
-    "\\Homeworks\\Base\\src\\PromoCodeFactory.Core",
-    "\\Homeworks\\Base\\src\\PromoCodeFactory.DataAccess",
-    "\\Homeworks\\Base\\src\\PromoCodeFactory.WebHost"
+    "\\Homeworks\\RabbitMQ\\src",
+    "\\Homeworks\\RabbitMQ\\src\\Pcf.ReceivingFromPartner",
+    "\\Homeworks\\UnitTests",
+    "\\Homeworks\\UnitTests\\src",
+    "\\Homeworks\\UnitTests\\src\\PromoCodeFactory.UnitTests",
+    "\\Homeworks\\UnitTests\\src\\PromoCodeFactory.UnitTests\\WebHost",
+    "\\Homeworks\\UnitTests\\src\\PromoCodeFactory.UnitTests\\WebHost\\Controllers",
+    "\\Homeworks\\UnitTests\\src\\PromoCodeFactory.UnitTests\\WebHost\\Controllers\\Partners"
   ],
-  "SelectedNode": "\\Homeworks\\Base\\src\\PromoCodeFactory.WebHost",
+  "SelectedNode": "\\Homeworks\\UnitTests\\src\\PromoCodeFactory.UnitTests\\WebHost\\Controllers\\Partners\\SetPartnerPromoCodeLimitAsyncTests.cs",
   "PreviewInSolutionExplorer": false
 }

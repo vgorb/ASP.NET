@@ -3,16 +3,92 @@
   "WorkspaceRootPath": "D:\\Work_directory\\Git_repository\\ASP.NET\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Lessons\\Module 4\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lessons\\Module 4\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\PromocodesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\PromocodesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Lessons\\Module 2. Publishing\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lessons\\Module 2. Publishing\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\PreferencesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\PreferencesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Lessons\\Module 1\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lessons\\Module 1\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\CustomersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\CustomersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Models\\CustomerResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Models\\CustomerResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Models\\PreferenceResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Models\\PreferenceResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\DbInitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\DbInitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\FakeDataFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\FakeDataFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Repositories\\EFRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Repositories\\EFRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\PromoCodeFactoryContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\PromoCodeFactoryContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\CustomerPreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\CustomerPreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\PromoCode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\PromoCode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\Preference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\Preference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\Customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\Customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\Administration\\Employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\Administration\\Employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\BaseEntity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\BaseEntity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\PromoCodeFactory.DataAccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\PromoCodeFactory.DataAccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Abstractions\\Repositories\\IRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\EF\\src\\PromoCodeFactory.Core\\Abstractions\\Repositories\\IRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\UnitTests\\src\\PromoCodeFactory.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\UnitTests\\src\\PromoCodeFactory.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\NoSQL\\src\\Pcf.ReceivingFromPartner\\Pcf.ReceivingFromPartner.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\NoSQL\\src\\Pcf.ReceivingFromPartner\\Pcf.ReceivingFromPartner.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\RabbitMQ\\src\\Pcf.ReceivingFromPartner\\Pcf.ReceivingFromPartner.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Homeworks\\RabbitMQ\\src\\Pcf.ReceivingFromPartner\\Pcf.ReceivingFromPartner.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,39 +103,288 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "README.md",
-              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Lessons\\Module 4\\README.md",
-              "RelativeDocumentMoniker": "Lessons\\Module 4\\README.md",
-              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Lessons\\Module 4\\README.md",
-              "RelativeToolTip": "Lessons\\Module 4\\README.md",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-03-20T14:12:36.011Z",
+              "Title": "PromocodesController.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\PromocodesController.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\PromocodesController.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\PromocodesController.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\PromocodesController.cs",
+              "ViewState": "AgIAAGgAAAAAAAAAAAAgwIwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:34:50.121Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "README.md",
-              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Lessons\\Module 2. Publishing\\README.md",
-              "RelativeDocumentMoniker": "Lessons\\Module 2. Publishing\\README.md",
-              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Lessons\\Module 2. Publishing\\README.md",
-              "RelativeToolTip": "Lessons\\Module 2. Publishing\\README.md",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-03-20T14:12:29.053Z"
+              "Title": "PreferencesController.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\PreferencesController.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\PreferencesController.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\PreferencesController.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\PreferencesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:30:24.178Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "README.md",
-              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Lessons\\Module 1\\README.md",
-              "RelativeDocumentMoniker": "Lessons\\Module 1\\README.md",
-              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Lessons\\Module 1\\README.md",
-              "RelativeToolTip": "Lessons\\Module 1\\README.md",
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\CustomersController.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAAALwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:26:43.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerResponse.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Models\\CustomerResponse.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Models\\CustomerResponse.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Models\\CustomerResponse.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Models\\CustomerResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:26:04.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PreferenceResponse.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Models\\PreferenceResponse.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Models\\PreferenceResponse.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Models\\PreferenceResponse.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Models\\PreferenceResponse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
-              "WhenOpened": "2026-03-20T14:12:22.877Z"
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:25:38.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\DbInitializer.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:18:59.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FakeDataFactory.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\FakeDataFactory.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\FakeDataFactory.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\FakeDataFactory.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\FakeDataFactory.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAwwIYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T16:14:07.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PromoCodeFactoryContext.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\PromoCodeFactoryContext.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\PromoCodeFactoryContext.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\PromoCodeFactoryContext.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Data\\PromoCodeFactoryContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:57:44.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerPreference.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\CustomerPreference.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\CustomerPreference.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\CustomerPreference.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\CustomerPreference.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:56:05.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PromoCode.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\PromoCode.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\PromoCode.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\PromoCode.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\PromoCode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:54:01.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Preference.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\Preference.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\Preference.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\Preference.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\Preference.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:52:33.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\Customer.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\Customer.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\Customer.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\PromoCodeManagement\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:51:32.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\BaseEntity.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\BaseEntity.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:44:16.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\Administration\\Employee.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\Administration\\Employee.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\Administration\\Employee.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.Core\\Domain\\Administration\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:43:11.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Program.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Program.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Program.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T15:05:07.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EFRepository.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Repositories\\EFRepository.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Repositories\\EFRepository.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Repositories\\EFRepository.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\Repositories\\EFRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwFIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T14:56:26.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Abstractions\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.Core\\Abstractions\\Repositories\\IRepository.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.Core\\Abstractions\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.Core\\Abstractions\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T14:50:59.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\UnitTests\\src\\PromoCodeFactory.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "RelativeDocumentMoniker": "Homeworks\\UnitTests\\src\\PromoCodeFactory.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\UnitTests\\src\\PromoCodeFactory.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "RelativeToolTip": "Homeworks\\UnitTests\\src\\PromoCodeFactory.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T14:46:58.491Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\RabbitMQ\\src\\Pcf.ReceivingFromPartner\\Pcf.ReceivingFromPartner.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "RelativeDocumentMoniker": "Homeworks\\RabbitMQ\\src\\Pcf.ReceivingFromPartner\\Pcf.ReceivingFromPartner.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\RabbitMQ\\src\\Pcf.ReceivingFromPartner\\Pcf.ReceivingFromPartner.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "RelativeToolTip": "Homeworks\\RabbitMQ\\src\\Pcf.ReceivingFromPartner\\Pcf.ReceivingFromPartner.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T14:46:45.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\NoSQL\\src\\Pcf.ReceivingFromPartner\\Pcf.ReceivingFromPartner.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "RelativeDocumentMoniker": "Homeworks\\NoSQL\\src\\Pcf.ReceivingFromPartner\\Pcf.ReceivingFromPartner.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\NoSQL\\src\\Pcf.ReceivingFromPartner\\Pcf.ReceivingFromPartner.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "RelativeToolTip": "Homeworks\\NoSQL\\src\\Pcf.ReceivingFromPartner\\Pcf.ReceivingFromPartner.UnitTests\\WebHost\\Controllers\\Partners\\CancelPartnerPromoCodeLimitAsyncTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T14:46:20.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PromoCodeFactory.DataAccess.csproj",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\PromoCodeFactory.DataAccess.csproj",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\PromoCodeFactory.DataAccess.csproj",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\PromoCodeFactory.DataAccess.csproj",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.DataAccess\\PromoCodeFactory.DataAccess.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-14T14:38:49.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Startup.cs",
+              "RelativeDocumentMoniker": "Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Startup.cs",
+              "ToolTip": "D:\\Work_directory\\Git_repository\\ASP.NET\\Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Startup.cs",
+              "RelativeToolTip": "Homeworks\\EF\\src\\PromoCodeFactory.WebHost\\Startup.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T14:36:00.302Z",
+              "EditorCaption": ""
             }
           ]
         }
