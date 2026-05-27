@@ -8,6 +8,15 @@ services:
       - 5433:5432
     environment: 
       - POSTGRES_PASSWORD=docker
+
+  #Administration MongoDb
+  promocode-factory-administration-mongodb:
+    image: "mongo:4.2.3"
+    container_name: 'promocode-factory-administration-mongodb'
+    restart: always
+    ports:
+      - "27018:27017"
+
   #Administration Api
   promocode-factory-administration-api:
     build: src/Pcf.Administration/
@@ -16,9 +25,12 @@ services:
     ports:
       - "8091:8080"
     environment:
-      - "ConnectionStrings:PromocodeFactoryAdministrationDb=Host=promocode-factory-administration-db;Database=promocode_factory_administration_db;Username=postgres;Password=docker"          
+      - "ConnectionStrings:PromocodeFactoryAdministrationDb=Host=promocode-factory-administration-db;Database=promocode_factory_administration_db;Username=postgres;Password=docker"
+      - "MongoDbSettings:ConnectionString=mongodb://promocode-factory-administration-mongodb:27017"
+      - "MongoDbSettings:DatabaseName=promocode_factory_administration_mongodb"
     depends_on: 
       - promocode-factory-administration-db
+      - promocode-factory-administration-mongodb
 
   #ReceivingFromPartner Db
   promocode-factory-receiving-from-partner-db:
