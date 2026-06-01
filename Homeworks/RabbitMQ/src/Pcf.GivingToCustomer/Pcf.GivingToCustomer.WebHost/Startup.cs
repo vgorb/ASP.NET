@@ -12,6 +12,8 @@ using Pcf.GivingToCustomer.DataAccess.Data;
 using Pcf.GivingToCustomer.DataAccess;
 using Pcf.GivingToCustomer.DataAccess.Repositories;
 using Pcf.GivingToCustomer.Integration;
+using Pcf.GivingToCustomer.Core.Services;
+using Pcf.GivingToCustomer.WebHost.RabbitMq;
 
 namespace Pcf.GivingToCustomer.WebHost
 {
@@ -42,6 +44,13 @@ namespace Pcf.GivingToCustomer.WebHost
             });
 
             AppContext.SetSwitch("Npgsql.EnableLegacyTimestampBehavior", true);
+
+            services.AddScoped<IPromoCodeService, PromoCodeService>();
+
+            services.Configure<RabbitMqSettings>(
+                Configuration.GetSection("RabbitMqSettings"));
+
+            services.AddHostedService<PromoCodeReceivedFromPartnerConsumer>();
 
             services.AddOpenApiDocument(options =>
             {

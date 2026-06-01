@@ -12,6 +12,7 @@ using Pcf.ReceivingFromPartner.DataAccess;
 using Pcf.ReceivingFromPartner.DataAccess.Repositories;
 using Pcf.ReceivingFromPartner.DataAccess.Data;
 using Pcf.ReceivingFromPartner.Integration;
+using Pcf.ReceivingFromPartner.WebHost.RabbitMq;
 
 namespace Pcf.ReceivingFromPartner.WebHost
 {
@@ -53,6 +54,10 @@ namespace Pcf.ReceivingFromPartner.WebHost
             });
 
             AppContext.SetSwitch("Npgsql.EnableLegacyTimestampBehavior", true);
+
+            services.Configure<RabbitMqSettings>(
+                Configuration.GetSection("RabbitMqSettings"));
+            services.AddScoped<IRabbitMqEventPublisher, RabbitMqEventPublisher>();
 
             services.AddOpenApiDocument(options =>
             {

@@ -17,9 +17,15 @@ services:
     ports:
       - "8091:8080"
     environment:
-      - "ConnectionStrings:PromocodeFactoryAdministrationDb=Host=promocode-factory-administration-db;Database=promocode_factory_administration_db;Username=postgres;Password=docker"          
+      - "ConnectionStrings__PromocodeFactoryAdministrationDb=Host=promocode-factory-administration-db;Database=promocode_factory_administration_db;Username=postgres;Password=docker"
+      - "RabbitMqSettings__Host=rabbitmq"
+      - "RabbitMqSettings__UserName=guest"
+      - "RabbitMqSettings__Password=guest"
+      - "RabbitMqSettings__ExchangeName=promo-code-received"
+      - "RabbitMqSettings__QueueName=promo-code-received-administration"
     depends_on: 
       - promocode-factory-administration-db
+      - rabbitmq
 
 
   #ReceivingFromPartner Db
@@ -40,11 +46,16 @@ services:
     ports:
       - "8092:8080"
     environment:
-      - "ConnectionStrings:PromocodeFactoryReceivingFromPartnerDb=Host=promocode-factory-receiving-from-partner-db;Database=promocode_factory_receiving_from_partner_db;Username=postgres;Password=docker"
-      - "IntegrationSettings:GivingToCustomerApiUrl=http://promocode-factory-giving-to-customer-api"    
-      - "IntegrationSettings:AdministrationApiUrl=http://promocode-factory-administration-api"       
+      - "ConnectionStrings__PromocodeFactoryReceivingFromPartnerDb=Host=promocode-factory-receiving-from-partner-db;Database=promocode_factory_receiving_from_partner_db;Username=postgres;Password=docker"
+      - "IntegrationSettings__GivingToCustomerApiUrl=http://promocode-factory-giving-to-customer-api"
+      - "IntegrationSettings__AdministrationApiUrl=http://promocode-factory-administration-api"
+      - "RabbitMqSettings__Host=rabbitmq"
+      - "RabbitMqSettings__UserName=guest"
+      - "RabbitMqSettings__Password=guest"
+      - "RabbitMqSettings__ExchangeName=promo-code-received"
     depends_on: 
       - promocode-factory-receiving-from-partner-db
+      - rabbitmq
   
   #GivingToCustomer Db
   promocode-factory-giving-to-customer-db:
@@ -64,6 +75,23 @@ services:
     ports:
       - "8093:8080"
     environment:
-      - "ConnectionStrings:PromocodeFactoryGivingToCustomerDb=Host=promocode-factory-giving-to-customer-db;Database=promocode_factory_giving_to_customer_db;Username=postgres;Password=docker"          
+      - "ConnectionStrings__PromocodeFactoryGivingToCustomerDb=Host=promocode-factory-giving-to-customer-db;Database=promocode_factory_giving_to_customer_db;Username=postgres;Password=docker"
+      - "RabbitMqSettings__Host=rabbitmq"
+      - "RabbitMqSettings__UserName=guest"
+      - "RabbitMqSettings__Password=guest"
+      - "RabbitMqSettings__ExchangeName=promo-code-received"
+      - "RabbitMqSettings__QueueName=promo-code-received-giving-to-customer"
     depends_on: 
       - promocode-factory-giving-to-customer-db
+      - rabbitmq
+  #Rabbit MQ
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: promocode-factory-rabbitmq
+    restart: always
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      - RABBITMQ_DEFAULT_USER=guest
+      - RABBITMQ_DEFAULT_PASS=guest

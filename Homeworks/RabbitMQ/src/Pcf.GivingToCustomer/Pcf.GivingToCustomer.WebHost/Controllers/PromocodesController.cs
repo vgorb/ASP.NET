@@ -5,7 +5,7 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Mvc;
 using Pcf.GivingToCustomer.Core.Abstractions.Repositories;
 using Pcf.GivingToCustomer.Core.Domain;
-using Pcf.GivingToCustomer.WebHost.Mappers;
+using Pcf.GivingToCustomer.Core.Services;
 using Pcf.GivingToCustomer.WebHost.Models;
 
 namespace Pcf.GivingToCustomer.WebHost.Controllers
@@ -19,15 +19,14 @@ namespace Pcf.GivingToCustomer.WebHost.Controllers
         : ControllerBase
     {
         private readonly IRepository<PromoCode> _promoCodesRepository;
-        private readonly IRepository<Preference> _preferencesRepository;
-        private readonly IRepository<Customer> _customersRepository;
+        private readonly IPromoCodeService _promoCodeService;
 
-        public PromocodesController(IRepository<PromoCode> promoCodesRepository,
-            IRepository<Preference> preferencesRepository, IRepository<Customer> customersRepository)
+        public PromocodesController(
+            IRepository<PromoCode> promoCodesRepository,
+            IPromoCodeService promoCodeService)
         {
             _promoCodesRepository = promoCodesRepository;
-            _preferencesRepository = preferencesRepository;
-            _customersRepository = customersRepository;
+            _promoCodeService = promoCodeService;
         }
 
         /// <summary>
@@ -59,22 +58,18 @@ namespace Pcf.GivingToCustomer.WebHost.Controllers
         [HttpPost]
         public async Task<IActionResult> GivePromoCodesToCustomersWithPreferenceAsync(GivePromoCodeRequest request)
         {
-            //Получаем предпочтение по имени
-            var preference = await _preferencesRepository.GetByIdAsync(request.PreferenceId);
+            var promoCode = await _promoCodeService.GivePromoCodesToCustomersWithPreferenceAsync(
+                request.PartnerId,
+                request.PromoCode,
+                request.ServiceInfo,
+                DateTime.Parse(request.BeginDate),
+                DateTime.Parse(request.EndDate),
+                request.PreferenceId);
 
-            if (preference == null)
+            if (promoCode == null)
             {
                 return BadRequest();
             }
-
-            //  Получаем клиентов с этим предпочтением:
-            var customers = await _customersRepository
-                .GetWhere(d => d.Preferences.Any(x =>
-                    x.Preference.Id == preference.Id));
-
-            PromoCode promoCode = PromoCodeMapper.MapFromModel(request, preference, customers);
-
-            await _promoCodesRepository.AddAsync(promoCode);
 
             return CreatedAtAction(nameof(GetPromocodesAsync), new { }, null);
         }
